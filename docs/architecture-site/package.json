@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@agent-tooling/next-root-dir-glob": "file:tools/next-root-dir-glob",
-    "@tailwindcss/postcss": "4.2.1",
+    "@tailwindcss/postcss": "4.3.5",
     "@types/node": "26.6.6",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
