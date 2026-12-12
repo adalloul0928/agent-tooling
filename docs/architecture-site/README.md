@@ -6,7 +6,7 @@ build independent of a font service.
 
 ## Development
 
-Requires Node.js 22.13 or later.
+Requires Node.js 26.15 or later.
 
 ```sh
 npm ci
