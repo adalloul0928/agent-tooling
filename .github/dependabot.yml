@@ -8,6 +8,9 @@ updates:
     labels:
       - dependencies
       - ci
+    groups:
+      workflow-actions:
+        patterns: ["*"]
 
   - package-ecosystem: npm
     directory: /docs/architecture-site
