@@ -23,7 +23,7 @@ Assign hotkeys in Raycast Settings after importing the extension.
 
 ## Development
 
-Requires Raycast on macOS and Node.js 22.22.2 or later.
+Requires Raycast on macOS and Node.js 26.15.0 or later.
 
 ```sh
 npm ci

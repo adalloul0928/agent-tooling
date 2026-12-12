@@ -32,7 +32,7 @@ Every candidate, including a static path, also passes the original
 matching behavior for bare parentheses even when a literal directory exists.
 The project `.npmrc` sets `install-links=true` so npm packs the local package
 and consistently installs the override during `npm ci`. The synchronous ES
-module export is supported by the site's Node 22.13+ requirement. Refresh the
+module export is supported by the site's Node 26.15+ requirement. Refresh the
 lockfile with npm 11; npm 10 can silently retain the original registry package
 when updating this scoped file override. Clean `npm ci` is supported on both,
 and the tests assert the identity of the adapter loaded by the installed plugin.
