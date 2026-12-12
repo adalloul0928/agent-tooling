@@ -20,13 +20,13 @@
   },
   "devDependencies": {
     "@agent-tooling/next-root-dir-glob": "file:tools/next-root-dir-glob",
-    "@tailwindcss/postcss": "4.2.1",
-    "@types/node": "26.6.6",
-    "@types/react": "19.3.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "eslint": "9.39.5",
     "eslint-config-next": "16.5.1",
-    "tailwindcss": "4.2.1",
+    "tailwindcss": "4.3.5",
     "typescript": "5.9.3"
   },
   "type": "module",
